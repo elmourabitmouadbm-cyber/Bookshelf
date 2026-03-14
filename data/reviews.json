@@ -1,0 +1,15 @@
+[
+  { "bookId": 1, "user": "Ali", "rating": 5, "comment": "Excellent livre pour comprendre JavaScript. Je le recommande vivement à tous les débutants !" },
+  { "bookId": 1, "user": "Karim", "rating": 4, "comment": "Très bien expliqué, surtout les parties sur les closures et les Promises." },
+  { "bookId": 1, "user": "Sofia", "rating": 4, "comment": "Bonne progression pédagogique, les exercices sont vraiment utiles." },
+  { "bookId": 2, "user": "Karim", "rating": 5, "comment": "Le meilleur livre pour CSS. Flexbox et Grid expliqués de manière très claire." },
+  { "bookId": 2, "user": "Nadia", "rating": 4, "comment": "Les exemples pratiques sont très bien choisis. J'ai appris énormément." },
+  { "bookId": 3, "user": "Omar", "rating": 4, "comment": "Très complet sur HTML5. La section sur les APIs web est particulièrement intéressante." },
+  { "bookId": 3, "user": "Yasmine", "rating": 3, "comment": "Bon contenu mais certaines sections manquent d'exemples pratiques." },
+  { "bookId": 4, "user": "Mehdi", "rating": 5, "comment": "Bootstrap 5 bien expliqué. Le chapitre sur le système de grille est excellent." },
+  { "bookId": 4, "user": "Leila", "rating": 4, "comment": "Parfait pour créer des sites responsives rapidement. Très accessible." },
+  { "bookId": 5, "user": "Amine", "rating": 5, "comment": "Le meilleur livre React disponible ! Les hooks sont expliqués parfaitement." },
+  { "bookId": 5, "user": "Fatima", "rating": 4, "comment": "Excellent pour les développeurs qui veulent passer au niveau supérieur avec React." },
+  { "bookId": 6, "user": "Reda", "rating": 5, "comment": "Incontournable pour la data science avec Python. Pandas est couvert en profondeur." },
+  { "bookId": 6, "user": "Samia", "rating": 4, "comment": "Très bon livre, les exemples avec des données réelles sont très pédagogiques." }
+]

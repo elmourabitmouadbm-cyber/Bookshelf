@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "title": "JavaScript Guide",
+    "author": "John Doe",
+    "image": "https://covers.openlibrary.org/b/id/8739161-L.jpg",
+    "description": "Un guide complet pour apprendre JavaScript moderne. De la syntaxe de base aux concepts avancés comme les Promises, async/await et les modules ES6.",
+    "rating": 4.2,
+    "genre": "Programmation"
+  },
+  {
+    "id": 2,
+    "title": "CSS Mastery",
+    "author": "Anna Smith",
+    "image": "https://covers.openlibrary.org/b/id/8091016-L.jpg",
+    "description": "Apprendre CSS avancé, Flexbox et Grid. Ce livre vous emmène des fondamentaux du CSS jusqu'aux techniques les plus modernes de mise en page.",
+    "rating": 4.5,
+    "genre": "Design Web"
+  },
+  {
+    "id": 3,
+    "title": "HTML5 & Web Design",
+    "author": "Michael Brown",
+    "image": "https://covers.openlibrary.org/b/id/8739164-L.jpg",
+    "description": "Maîtriser HTML5 et les nouvelles APIs web. Explorez les canvas, la géolocalisation, le stockage local et toutes les nouvelles fonctionnalités d'HTML5.",
+    "rating": 4.1,
+    "genre": "Développement Web"
+  },
+  {
+    "id": 4,
+    "title": "Learning Bootstrap",
+    "author": "Sarah Wilson",
+    "image": "https://covers.openlibrary.org/b/id/10527843-L.jpg",
+    "description": "Créer des sites responsives avec Bootstrap 5. Apprenez à utiliser le système de grille, les composants et les utilitaires pour créer des interfaces modernes.",
+    "rating": 4.3,
+    "genre": "Framework CSS"
+  },
+  {
+    "id": 5,
+    "title": "React pour les Pros",
+    "author": "Lucas Martin",
+    "image": "https://covers.openlibrary.org/b/id/8739162-L.jpg",
+    "description": "Développement d'applications React avancées. Hooks, Context API, Redux, performance et bonnes pratiques pour des applications React de production.",
+    "rating": 4.7,
+    "genre": "Framework JS"
+  },
+  {
+    "id": 6,
+    "title": "Python Data Science",
+    "author": "Emma Davis",
+    "image": "https://covers.openlibrary.org/b/id/12624022-L.jpg",
+    "description": "Analyse de données avec Python. NumPy, Pandas, Matplotlib et Scikit-learn pour transformer des données brutes en insights précieux.",
+    "rating": 4.6,
+    "genre": "Data Science"
+  },
+  {
+    "id": 7,
+    "title": "You Don't Know JS Yet",
+    "author": "Kyle Simpson",
+    "image": "https://covers.openlibrary.org/b/id/12644480-L.jpg",
+    "description": "Une plongée profonde dans les mécanismes internes de JavaScript. Ce livre explore les fermetures (closures), la portée (scope) et le fonctionnement réel du moteur JS.",
+    "rating": 4.9,
+    "genre": "Programmation"
+  },
+  {
+    "id": 8,
+    "title": "Refactoring UI",
+    "author": "Adam Wathan & Steve Schoger",
+    "image": "https://covers.openlibrary.org/b/id/10352512-L.jpg",
+    "description": "Apprenez à concevoir de superbes interfaces utilisateur en utilisant des tactiques de design concrètes plutôt que de la théorie artistique abstraite.",
+    "rating": 4.8,
+    "genre": "Design Web"
+  },
+  {
+    "id": 9,
+    "title": "Node.js Design Patterns",
+    "author": "Mario Casciaro",
+    "image": "https://covers.openlibrary.org/b/id/10393282-L.jpg",
+    "description": "Maîtrisez les meilleures pratiques pour créer des applications Node.js évolutives et robustes en utilisant des patterns de conception éprouvés.",
+    "rating": 4.6,
+    "genre": "Programmation"
+  },
+  {
+    "id": 10,
+    "title": "SVG Essentials",
+    "author": "J. David Eisenberg",
+    "image": "https://covers.openlibrary.org/b/id/8240409-L.jpg",
+    "description": "Tout ce qu'il faut savoir pour créer des graphiques vectoriels interactifs et performants pour le web moderne.",
+    "rating": 4.3,
+    "genre": "Design Web"
+  },
+  {
+    "id": 11,
+    "title": "Inclusive Components",
+    "author": "Heydon Pickering",
+    "image": "https://covers.openlibrary.org/b/id/10531585-L.jpg",
+    "description": "Un guide pratique pour concevoir des composants web accessibles (A11y). Indispensable pour s'assurer que vos interfaces fonctionnent pour tout le monde.",
+    "rating": 4.9,
+    "genre": "Design Web / Accessibilité"
+  },
+  {
+    "id": 12,
+    "title": "Programming TypeScript",
+    "author": "Boris Cherny",
+    "image": "https://covers.openlibrary.org/b/id/8404221-L.jpg",
+    "description": "Passez au niveau supérieur en ajoutant un typage statique à vos projets JS. Apprenez à rendre votre code plus sûr, plus lisible et plus facile à maintenir.",
+    "rating": 4.7,
+    "genre": "Programmation"
+  },
+  {
+    "id": 13,
+    "title": "Seven Databases in Seven Weeks",
+    "author": "Luc Perkins",
+    "image": "https://covers.openlibrary.org/b/id/8243685-L.jpg",
+    "description": "Une exploration comparative de PostgreSQL, MongoDB, Redis et d'autres. Parfait pour choisir la bonne base de données selon votre projet web.",
+    "rating": 4.5,
+    "genre": "Programmation / Backend"
+  },
+  {
+    "id": 14,
+    "title": "Testing JavaScript Applications",
+    "author": "Lucas da Costa",
+    "image": "https://covers.openlibrary.org/b/id/10411227-L.jpg",
+    "description": "Apprenez à tester vos applications avec Jest, Cypress et Testing Library pour garantir la stabilité de votre code en production.",
+    "rating": 4.4,
+    "genre": "Programmation / QA"
+  },
+  {
+    "id": 15,
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt & David Thomas",
+    "image": "https://covers.openlibrary.org/b/id/10360775-L.jpg",
+    "description": "Le classique indémodable sur la philosophie du métier de développeur. Apprenez à écrire du code propre, flexible et à gérer votre carrière.",
+    "rating": 4.9,
+    "genre": "Programmation / Carrière"
+  }
+]
